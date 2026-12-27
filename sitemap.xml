@@ -1,39 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://samerselim-portfolio-pi.vercel.app/</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://samerselim-portfolio-pi.vercel.app/#About</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://samerselim-portfolio-pi.vercel.app/#service</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://samerselim-portfolio-pi.vercel.app/#Works</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://samerselim-portfolio-pi.vercel.app/#Pricing</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://samerselim-portfolio-pi.vercel.app/#Contact</loc>
-    <lastmod>2026-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://samerselim-portfolio-pi.vercel.app/img/samer-selim-front-end-developer.jpg</image:loc>
+      <image:title>Samer Selim - Front-End Developer</image:title>
+      <image:caption>Samer Selim Portfolio - React Front-End Developer</image:caption>
+    </image:image>
   </url>
 </urlset>
